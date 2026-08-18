@@ -1,4 +1,8 @@
+
+
 # flutter_calculator
+
+The project name in `pubspec.yaml` is `ft_calculator`.
 
 ## Preview
 
